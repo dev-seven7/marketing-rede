@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Natal Øliver's + Coca-Cola · como funciona</title><meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F3EF;--card:#FFFFFF;--card-2:#EEEAE3;--ink:#17140F;--ink-2:#4A443B;--ink-3:#857D71;--rule:#DDD7CD;
+  --olv:#C8372D;--tmk:#3346A8;--ogr:#D80A5F;--rob:#2B2622;--good:#1F7A4A;--good-bg:#1F7A4A16;--bad:#B4421F;--bad-bg:#B4421F14;--warn:#9A6A00;--warn-bg:#F0B35B26;--night:#16130F;
+  --display:'Bricolage Grotesque','Arial Narrow',system-ui,sans-serif;--body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --shadow:0 1px 0 #17140F0a,0 18px 40px -26px #17140F55;--maxw:1080px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#121010;--card:#1B1816;--card-2:#24201D;--ink:#F3EEE7;--ink-2:#CFC6BA;--ink-3:#958B7E;--rule:#332D28;
+  --olv:#E5584C;--tmk:#7F90F0;--ogr:#F2508E;--rob:#D9CFC2;--good:#6CC797;--good-bg:#6CC79720;--bad:#F08A63;--bad-bg:#F08A6322;--warn:#F0B35B;--warn-bg:#F0B35B22;--night:#0B0A09;--shadow:0 1px 0 #0000,0 18px 40px -24px #000c;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#121010;--card:#1B1816;--card-2:#24201D;--ink:#F3EEE7;--ink-2:#CFC6BA;--ink-3:#958B7E;--rule:#332D28;
+  --olv:#E5584C;--tmk:#7F90F0;--ogr:#F2508E;--rob:#D9CFC2;--good:#6CC797;--good-bg:#6CC79720;--bad:#F08A63;--bad-bg:#F08A6322;--warn:#F0B35B;--warn-bg:#F0B35B22;--night:#0B0A09;--shadow:0 1px 0 #0000,0 18px 40px -24px #000c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:16px}
+p{margin:0 0 12px} strong,b{font-weight:800}
+h1,h2,h3{text-wrap:balance}
+a{color:inherit}
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;height:56px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;font:700 13px var(--body);color:var(--ink-2);padding:7px 14px;border-radius:999px;border:1px solid var(--rule);display:inline-flex;align-items:center;gap:8px}
+.tabs a .d{width:8px;height:8px;border-radius:2px}
+.toggle{flex:none;border:1px solid var(--rule);background:transparent;color:var(--ink-2);font:700 12px var(--body);padding:7px 12px;border-radius:999px;cursor:pointer}
+.hero{background:var(--night);color:#F3EEE7;position:relative;overflow:hidden}
+.hero .wrap{padding-block:64px 48px;position:relative}
+.stripes{position:absolute;inset:0 0 auto auto;width:min(46%,420px);height:100%;display:grid;grid-template-columns:repeat(3,1fr)}
+.stripes i:nth-child(1){background:#C8372D}.stripes i:nth-child(2){background:#3346A8}.stripes i:nth-child(3){background:#D80A5F}
+.stripes::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#16130F 0%,#16130Fcc 30%,#16130F00 100%)}
+.eyebrow{font:800 12px var(--body);letter-spacing:.18em;text-transform:uppercase;color:#C9BFB2;position:relative}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(42px,8.5vw,92px);line-height:.92;letter-spacing:-.035em;margin:16px 0 20px;position:relative;max-width:13ch}
+.hero h1 em{font-style:normal;color:#F0B35B;display:block}
+.lede{font-size:clamp(16px,2vw,18px);color:#D8CFC3;max-width:56ch;margin:0;position:relative}
+.pend{position:relative;margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.pend div{background:#ffffff12;border:1px dashed #F0B35B;border-radius:14px;padding:14px 16px;font-size:14px;color:#E8DFD3}
+.pend b{color:#F0B35B;display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.brand{--c:var(--olv)}.brand.tmk{--c:var(--tmk)}.brand.ogr{--c:var(--ogr)}.brand.rob{--c:#2B2622}
+.chapter{margin-inline:calc(50% - 50vw);padding-inline:max(16px,calc(50vw - var(--maxw)/2 + 16px));padding-block:56px 44px;background:var(--c);color:#fff;position:relative;overflow:hidden}
+.chapter::after{content:attr(data-mark);position:absolute;right:max(10px,calc(50vw - var(--maxw)/2));bottom:-.18em;font-family:var(--display);font-weight:800;font-size:clamp(100px,20vw,230px);line-height:1;letter-spacing:-.05em;color:#ffffff1c;pointer-events:none}
+.chapter .tag{display:inline-block;font:800 12px var(--body);letter-spacing:.16em;text-transform:uppercase;background:#ffffff26;border:1px solid #ffffff4d;padding:6px 13px;border-radius:999px}
+.chapter h2{font-family:var(--display);font-weight:800;font-size:clamp(40px,7.5vw,80px);line-height:.92;letter-spacing:-.035em;margin:16px 0 14px;max-width:15ch;position:relative;z-index:1}
+.chapter .intro{font-size:clamp(15px,2vw,18px);max-width:58ch;opacity:.95;margin:0;position:relative;z-index:1}
+.block{padding-block:40px 4px}
+.bh{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.bh .n{font-family:var(--display);font-weight:800;font-size:14px;color:var(--c);border:2px solid var(--c);border-radius:8px;padding:0 7px;flex:none}
+.bh h3{font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.sub{color:var(--ink-3);font-size:14px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.kpi{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.kpi .l{font:700 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.kpi .v{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.1;letter-spacing:-.02em;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:13.5px;color:var(--ink-2)}
+.up{color:var(--good);font-weight:800}.dn{color:var(--bad);font-weight:800}
+.ph{background:var(--warn-bg);border:2px dashed var(--warn);border-radius:16px;padding:18px 20px;color:var(--ink)}
+.ph .l{font:800 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--warn)}
+.ph p{margin:6px 0 0;color:var(--ink-2);font-size:14.5px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
+.card h4{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.01em;margin:0 0 6px;line-height:1.15}
+.card .when{font:800 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:4px 0}
+.alert{border-left:4px solid var(--bad);background:var(--bad-bg)}
+.okc{border-left:4px solid var(--good);background:var(--good-bg)}
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden;font-size:14px;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{padding:10px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.tbl th{font:800 11.5px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);background:var(--card-2)}
+.tbl tr:last-child td{border-bottom:0}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;font:800 11px var(--body);letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--card-2);color:var(--ink-2);margin:0 4px 4px 0}
+.pill.o{background:#C8372D22;color:var(--olv)}.pill.t{background:#3346A822;color:var(--tmk)}.pill.g{background:#D80A5F22;color:var(--ogr)}.pill.r{background:var(--card-2);color:var(--ink)}
+.timeline{display:grid;gap:10px}
+.tl{display:grid;grid-template-columns:96px 1fr;gap:14px;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 16px}
+.tl .dt{font-family:var(--display);font-weight:800;font-size:20px;line-height:1.1}
+.tl .dt small{display:block;font:700 12px var(--body);color:var(--ink-3)}
+@media (max-width:520px){.tl{grid-template-columns:1fr;gap:4px}}
+.quote{font-family:var(--display);font-weight:700;font-size:clamp(20px,3vw,26px);line-height:1.2;letter-spacing:-.01em;border-left:4px solid var(--c);padding:4px 0 4px 16px;margin:8px 0 16px}
+.rows{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:baseline;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:11px 16px}
+.row .dt{font-family:var(--display);font-weight:800;font-size:17px;line-height:1.15}
+.row.hl{border:2px solid var(--ogr);background:color-mix(in srgb,var(--ogr) 8%,var(--card))}
+@media (max-width:520px){.row{grid-template-columns:1fr;gap:2px}}
+footer{border-top:1px solid var(--rule);margin-top:56px;padding-block:28px 48px;color:var(--ink-3);font-size:13px}
+footer a{color:var(--ink-2)}
+
+.hero .stripes{width:min(40%,360px)}.hero.one .stripes{grid-template-columns:1fr}.hero.one .stripes i{background:var(--hc)!important}
+.sec{padding-block:36px 0}.sec h2{font-family:var(--display);font-weight:800;font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;line-height:1.05;margin:0 0 6px}
+.kpi.big{border-top:4px solid var(--c)}
+.did{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.chan{display:inline-block;font:800 12px var(--body);letter-spacing:.14em;text-transform:uppercase;background:#ffffff1f;border:1px solid #ffffff40;color:#fff;padding:6px 12px;border-radius:999px;position:relative;margin-left:6px}
+
+:root{--olv:#8E1B2B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--olv:#E5707E}}
+:root[data-theme="dark"]{--olv:#E5707E}
+.hero{background:#4A0C17}.hero .wrap{padding-block:44px 48px}
+.hero img{height:84px;width:auto;display:block;margin-bottom:26px}
+.hero h1{font-size:clamp(38px,7vw,76px);max-width:15ch}.hero h1 em{color:#F2CF7E}
+.eyebrow{color:#E9C9BF}.lede{color:#F3E3DC}
+main{--c:var(--olv)}
+.block{padding-block:48px 4px}.block h2{font-family:var(--display);font-weight:800;font-size:clamp(26px,4vw,36px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.card p:last-child{margin-bottom:0}.card .when{margin-bottom:8px}
+.photo{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:start}.photo img{width:120px;height:120px;object-fit:cover;border-radius:12px}
+.dots{display:flex;flex-wrap:wrap;gap:5px;margin:14px 0 10px}.dots i{width:24px;height:14px;border-radius:3px}
+.dots .m{background:#D9A531}.dots .c{background:var(--olv)}.dots .o{background:color-mix(in srgb,var(--olv) 32%,var(--card))}
+.big{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;letter-spacing:-.03em}
+.key{font-size:14px;color:var(--ink-2);display:flex;gap:8px;align-items:center;margin:4px 0}.key i{flex:none;width:18px;height:11px;border-radius:3px}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:10px}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 16px 14px 58px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--olv);color:var(--card);font:800 14px/28px var(--body);text-align:center}
+.yes{color:var(--good);font-weight:800}.nw{white-space:nowrap}
+.fine{font-size:14px;color:var(--ink-2)}
+@media (max-width:520px){.tbl th,.tbl td{padding:9px 8px;font-size:13px}.photo{grid-template-columns:84px 1fr}.photo img{width:84px;height:84px}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<img src="img/logo-olivers.svg" alt="Øliver's Pizza Artesanal">
+<div class="eyebrow">Øliver's + Coca-Cola® · delivery · 07 a 25/12</div>
+<h1>Natal com presente <em>no delivery.</em></h1>
+<p class="lede">Como a campanha funciona na sua loja: o que você recebe, o que vai em cada pedido e o que fazer quando o cliente ganha.</p>
+</div></header>
+<main class="wrap">
+
+<section class="block"><h2>As duas fases</h2><p class="sub">Vale pros pedidos de delivery no iFood, no 99Food e no cardápio próprio.</p>
+<div class="two">
+<div class="card"><div class="when">Fase 1 · a partir de 07/12</div><h4>Combos e garrafinhas</h4>
+<p>Entram os combos de Natal, com Pizza de Rabanada e Coca-Cola.</p>
+<div class="photo"><img src="img/garrafinha.jpg" alt="Garrafinha dourada de Natal da Coca-Cola"><p>Os <b>primeiros pedidos de combo</b> ganham a garrafinha de Natal, um enfeite pra árvore. A quantidade da sua loja será confirmada.</p></div></div>
+<div class="card"><div class="when">Fase 2 · de 11 a 25/12</div><h4>Christmas Ticket</h4>
+<p>Os tickets começam a ir nos pedidos, presos à caixa da pizza.</p>
+<ul><li><b>Combos de Natal:</b> todo pedido leva um ticket</li><li><b>Outros pedidos com Coca-Cola</b>, 1,5L ou lata: levam enquanto houver tickets</li></ul>
+<p class="fine" style="margin-top:12px">Em 24/12 as lojas não abrem. Em 25/12, segue o funcionamento da sua loja.</p></div>
+</div></section>
+
+<section class="block"><h2>Sua loja recebe 55 tickets</h2><p class="sub">Separe em dois grupos assim que chegarem.</p>
+<div class="two">
+<div class="card"><div class="big">25</div><b>pros combos de Natal</b>
+<div class="dots" role="img" aria-label="5 Mega Premiados e 20 normais"><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div>
+<div class="key"><i style="background:#D9A531"></i>5 Mega Premiados</div><div class="key"><i style="background:var(--olv)"></i>20 normais</div></div>
+<div class="card"><div class="big">30</div><b>pros outros pedidos com Coca-Cola</b>
+<div class="dots" role="img" aria-label="30 normais"><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i></div>
+<div class="key"><i style="background:color-mix(in srgb,var(--olv) 32%,var(--card))"></i>30 normais</div></div>
+</div></section>
+
+<section class="block"><h2>O que cada ticket dá</h2><p class="sub">Os dois são iguais na frente. A diferença está no verso.</p>
+<div class="two">
+<div class="card"><h4>Ticket normal</h4><p><b>R$ 50 no próximo pedido</b>, com o cupom impresso no verso.</p>
+<ul><li>Pedido mínimo de R$ 180</li><li>Só no site pedidos.oliverspizza.com.br</li><li>1 uso por CPF</li><li>Válido até 15/01/2027</li></ul></div>
+<div class="card"><h4>Mega Premiado</h4><p><b>São 5 por loja</b>, cada um com um código próprio. O cliente ganha:</p>
+<ul><li>1 pedido no delivery: pizza salgada grande, pizza doce média e Coca-Cola</li><li>1 experiência no rodízio com acompanhante e 1 Coca-Cola por pessoa</li><li>O cupom de R$ 50, com as mesmas regras</li><li>Válido até 15/01/2027</li></ul></div>
+</div></section>
+
+<section class="block"><h2>Na hora do pedido</h2><p class="sub">Da chegada dos tickets até a saída do motoboy.</p>
+<ol class="steps">
+<li><b>Misture os 5 Mega Premiados com os 20 normais</b> do grupo dos combos e deixe a frente virada pra cima.</li>
+<li><b>Saiu um combo de Natal?</b> Pegue o próximo ticket do grupo de 25, sem escolher.</li>
+<li><b>Saiu outro pedido com Coca-Cola?</b> Pegue um ticket do grupo de 30.</li>
+<li><b>Prenda o ticket na caixa.</b> É 1 por pedido.</li>
+<li><b>Acabaram os 25?</b> Use os que sobraram do outro grupo. O combo tem prioridade.</li>
+</ol></section>
+
+<section class="block"><h2>O cliente achou um Mega Premiado</h2><p class="sub">Quem atende é a central. A loja entra no pedido e no rodízio.</p>
+<ol class="steps">
+<li><b>O cliente chama a central</b> pelo QR code do ticket e manda nome, telefone, CPF e uma foto do ticket.</li>
+<li><b>A central confere o código</b> e registra na planilha de controle.</li>
+<li><b>A central agenda</b> o pedido do delivery e a reserva do rodízio com a loja.</li>
+<li><b>No dia do rodízio, o cliente apresenta o ticket.</b> A loja confere o código antes de liberar.</li>
+</ol>
+<p class="fine" style="margin-top:14px">Se o cliente falar direto com a loja, passe o contato da central: WhatsApp (21) 99899-5452.</p></section>
+
+<section class="block"><h2>Por unidade</h2><p class="sub">São 9 lojas. O rodízio do Mega Premiado pode ser usado em qualquer uma das 5 com salão.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th>Unidade</th><th>Tickets</th><th>Códigos do Mega</th><th>Recebe rodízio</th></tr></thead><tbody><tr><td><b>Copacabana</b></td><td>55</td><td class="nw">COPA 01 a COPA 05</td><td>Não</td></tr><tr><td><b>Lapa</b></td><td>55</td><td class="nw">LAPA 01 a LAPA 05</td><td>Não</td></tr><tr><td><b>Niterói</b></td><td>55</td><td class="nw">NITE 01 a NITE 05</td><td><span class=yes>Sim</span></td></tr><tr><td><b>Maricá</b></td><td>55</td><td class="nw">MARI 01 a MARI 05</td><td><span class=yes>Sim</span></td></tr><tr><td><b>Itaipuaçu</b></td><td>55</td><td class="nw">ITA 01 a ITA 05</td><td>Não</td></tr><tr><td><b>São Gonçalo</b></td><td>55</td><td class="nw">SG 01 a SG 05</td><td><span class=yes>Sim</span></td></tr><tr><td><b>Alcântara</b></td><td>55</td><td class="nw">ALC 01 a ALC 05</td><td>Não</td></tr><tr><td><b>Cabo Frio</b></td><td>55</td><td class="nw">CABO 01 a CABO 05</td><td><span class=yes>Sim</span></td></tr><tr><td><b>Araruama</b></td><td>55</td><td class="nw">ARA 01 a ARA 05</td><td><span class=yes>Sim</span></td></tr></tbody></table></div>
+<p class="fine" style="margin-top:12px">Em breve, o rodízio também vale na Região Oceânica.</p></section>
+
+<section class="block"><h2>Regras do Mega Premiado</h2>
+<div class="card"><p>Rodízio em Maricá, Araruama, Cabo Frio, Niterói e São Gonçalo (em breve, Região Oceânica), com o ticket em mãos. Reserva e pedido especial: só pela central. Cupom: só no site, em pedidos acima de R$ 180. Brinde pessoal e intransferível. Não acumula com outras promoções, não vale dinheiro e não pode ser duplicado. Fraude ou dados falsos cancelam o prêmio. Válido até 15/01/2027.</p></div></section>
+</main>
+<footer><div class="wrap">Marketing · Grupo ROB Food · Natal 2026</div></footer>
+</body></html>
